@@ -1,0 +1,10 @@
+{
+  "name": "Adlib on send",
+  "description": "",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "app.html",
+    "default_icon": ""
+  }
+}
